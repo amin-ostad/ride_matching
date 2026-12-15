@@ -1,0 +1,16 @@
+{
+  "nodes": [
+    {"id": "A", "x": 0, "y": 0},
+    {"id": "B", "x": 100, "y": 0},
+    {"id": "C", "x": 200, "y": 0},
+    {"id": "D", "x": 300, "y": 0},
+    {"id": "E", "x": 150, "y": 100}
+  ],
+  "edges": [
+    {"from": "A", "to": "B", "distanceM": 100, "baseTimeSec": 60, "trafficFactor": 1},
+    {"from": "B", "to": "C", "distanceM": 180, "baseTimeSec": 60, "trafficFactor": 1},
+    {"from": "C", "to": "D", "distanceM": 100, "baseTimeSec": 60, "trafficFactor": 1},
+    {"from": "B", "to": "E", "distanceM": 125, "baseTimeSec": 50, "trafficFactor": 1},
+    {"from": "E", "to": "C", "distanceM": 125, "baseTimeSec": 50, "trafficFactor": 1}
+  ]
+}
